@@ -1,0 +1,32 @@
+# Cookies / Tokens / Secrets — 永远不要 commit
+*.token
+*cookies.json
+*.cookie
+.env
+.env.*
+!.env.template
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Local test outputs
+test_outputs/
+*.local.*
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Sensitive — 实战中可能误产生
+secrets/
+my-keys/
+*-private.*
